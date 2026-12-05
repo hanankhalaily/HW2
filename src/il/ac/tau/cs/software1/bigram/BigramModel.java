@@ -112,7 +112,6 @@ public class BigramModel {
 
     return result;
 }
-    }
 
     /*
      * @post: mVocabulary = prev(mVocabulary)
